@@ -1,0 +1,46 @@
+Feature,Coefficient
+categorical__Contract_Month-to-month,0.6960664607802742
+categorical__InternetService_Fiber optic,0.6609059140117447
+numeric__TotalCharges,0.6074328366753754
+categorical__StreamingTV_Yes,0.25208088022407515
+categorical__StreamingMovies_Yes,0.24473201864664368
+categorical__PaymentMethod_Electronic check,0.22909618437810092
+categorical__OnlineSecurity_No,0.1993709431692541
+categorical__TechSupport_No,0.1768529814617839
+categorical__MultipleLines_Yes,0.12275020641035402
+categorical__DeviceProtection_Yes,0.08331467514262628
+categorical__OnlineBackup_No,0.07985646978226695
+numeric__SeniorCitizen,0.07572688260211892
+categorical__PaperlessBilling_Yes,0.034261247272998445
+categorical__Dependents_No,0.02093057745691755
+categorical__OnlineBackup_Yes,-0.007784526596157914
+categorical__DeviceProtection_No,-0.011242731956519324
+categorical__PhoneService_No,-0.07075576190571152
+categorical__MultipleLines_No phone service,-0.07075576190571152
+categorical__Partner_No,-0.07222742191215244
+categorical__gender_Female,-0.08635935201646694
+categorical__gender_Male,-0.09847045925416814
+categorical__Contract_One year,-0.10319523132904015
+categorical__TechSupport_Yes,-0.1047810382756648
+categorical__PaymentMethod_Credit card (automatic),-0.10944222100959054
+categorical__Partner_Yes,-0.11260238935847042
+categorical__PhoneService_Yes,-0.11407404936492539
+categorical__PaymentMethod_Mailed check,-0.12327265348345447
+categorical__OnlineSecurity_Yes,-0.1272989999831542
+categorical__StreamingMovies_No,-0.17266007546054693
+categorical__StreamingTV_No,-0.18000893703797088
+categorical__PaymentMethod_Bank transfer (automatic),-0.18121112115568858
+categorical__Dependents_Yes,-0.20576038872755206
+categorical__PaperlessBilling_No,-0.21909105854362293
+categorical__MultipleLines_No,-0.2368242557752724
+categorical__DeviceProtection_No internet service,-0.25690175445673663
+categorical__TechSupport_No internet service,-0.25690175445673663
+categorical__InternetService_No,-0.25690175445673663
+categorical__OnlineSecurity_No internet service,-0.25690175445673663
+categorical__StreamingMovies_No internet service,-0.25690175445673663
+categorical__StreamingTV_No internet service,-0.25690175445673663
+categorical__OnlineBackup_No internet service,-0.25690175445673663
+categorical__InternetService_DSL,-0.5888339708256346
+numeric__MonthlyCharges,-0.6211372180533734
+categorical__Contract_Two year,-0.7777010407218797
+numeric__tenure,-1.2503739536560154

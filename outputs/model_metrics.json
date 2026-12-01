@@ -1,0 +1,19 @@
+{
+    "selected_model": "Logistic Regression",
+    "results": {
+        "Logistic Regression": {
+            "accuracy": 0.7256574271499645,
+            "precision": 0.4901315789473684,
+            "recall": 0.7967914438502673,
+            "f1_score": 0.6069246435845214,
+            "roc_auc": 0.8351344145860403
+        },
+        "Random Forest": {
+            "accuracy": 0.751954513148543,
+            "precision": 0.5245579567779961,
+            "recall": 0.713903743315508,
+            "f1_score": 0.6047565118912798,
+            "roc_auc": 0.8249776105108946
+        }
+    }
+}
